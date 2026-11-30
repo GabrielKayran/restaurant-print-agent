@@ -178,6 +178,8 @@ export class JobProcessor {
         return buildReceipt(payload, paperWidth);
       case 'TEST_PAGE':
         return buildTestPage(payload as unknown as TestPagePayload, paperWidth);
+      case 'TABLE_BILL':
+        return buildTableBill(payload as unknown as TableBillPayload, paperWidth);
       default:
         throw new Error(`Tipo de job desconhecido: ${type}`);
     }
